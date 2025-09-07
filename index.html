@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geography Trivia — Support</title>
+<meta name="description" content="Help & support for the Geography Trivia iOS app. FAQ, purchases, restore, privacy, and contact.">
+<style>
+  :root{
+    --bg:#0b0c10; --paper:#ffffff; --ink:#1b1b1f; --muted:#62636a; --brand:#3b82f6; --brand-2:#8b5cf6; --line:#e9eaf0;
+    --radius:16px; --shadow:0 8px 24px rgba(0,0,0,.08);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#0b0c10; --paper:#121319; --ink:#e9eaf0; --muted:#a6a7ad; --line:#23242b; --shadow:0 8px 28px rgba(0,0,0,.35); }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink);
+  }
+  .hero{
+    background: linear-gradient(135deg, var(--brand), var(--brand-2));
+    color:white;
+  }
+  .wrap{ max-width:860px; margin:0 auto; padding:28px 20px; }
+  .hero .wrap{ padding:56px 20px 40px; }
+  h1{margin:0 0 10px; font-size:36px; letter-spacing:.2px}
+  .sub{opacity:.95; font-size:17px; max-width:680px}
+  .grid{ display:grid; gap:18px; grid-template-columns:1fr; margin-top:-28px }
+  @media(min-width:820px){ .grid{ grid-template-columns:1fr 1fr } }
+  .card{
+    background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+    padding:18px 18px; transition:transform .2s ease;
+  }
+  .card:hover{ transform:translateY(-2px) }
+  h2{ font-size:20px; margin:2px 0 12px }
+  a{ color:#0b6cf0; text-decoration:none }
+  a:hover{ text-decoration:underline }
+  .mono{ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; background:rgba(0,0,0,.06); padding:2px 6px; border-radius:6px }
+  @media (prefers-color-scheme:dark){ .mono{ background:rgba(255,255,255,.06) } }
+  details{
+    border:1px solid var(--line); border-radius:12px; padding:12px 14px; background:transparent;
+  }
+  details+details{ margin-top:10px }
+  summary{ cursor:pointer; font-weight:600; outline:none; }
+  .footer{
+    border-top:1px solid var(--line); margin-top:28px;
+  }
+  .muted{ color:var(--muted) }
+  .badge{ display:inline-block; padding:2px 8px; border-radius:999px; background:rgba(59,130,246,.12); color:#1f6de6; font-weight:600; font-size:12px }
+  @media (prefers-color-scheme:dark){ .badge{ background:rgba(59,130,246,.18); color:#7aa8ff } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Support</span>
+    <h1>Geography Trivia</h1>
+    <p class="sub">Quick help for our flags & capitals quiz. Find answers, restore purchases, or contact us directly.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="grid" aria-label="Quick cards">
+    <article class="card">
+      <h2>Contact</h2>
+      <p>Email us anytime: <a href="mailto:support@efegerek.com">support@efegerek.com</a></p>
+      <p class="muted">Response within 1–2 business days.</p>
+    </article>
+
+    <article class="card">
+      <h2>Requirements</h2>
+      <p>iPhone with iOS 17.0 or later.</p>
+      <p class="muted">Please include your device model & iOS version when reporting an issue.</p>
+    </article>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Purchases & Restore</h2>
+    <p><strong>Remove Ads</strong> is a one-time, non-consumable purchase. If you change devices, tap <em>Restore Purchases</em> inside the app while signed in with the same Apple ID.</p>
+    <ul>
+      <li>Still seeing ads after purchase? Tap <em>Restore Purchases</em> again and restart the app.</li>
+      <li>Please send us your purchase date and a masked receipt if the issue persists (no sensitive info).</li>
+    </ul>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <h2>FAQ</h2>
+
+    <details>
+      <summary>Ads don’t show / show too often</summary>
+      <p>Ad availability can vary by region and time. Check your internet connection and restart the app. You can remove ads permanently with the “Remove Ads” purchase.</p>
+    </details>
+
+    <details>
+      <summary>I bought Remove Ads but still see ads</summary>
+      <p>Make sure you’re using the same Apple ID. Open the app and tap <em>Restore Purchases</em>. If you still see ads, contact us with your device model and iOS version.</p>
+    </details>
+
+    <details>
+      <summary>The app won’t open or crashes</summary>
+      <p>Update to the latest version and reboot your device. If it continues, tell us the steps to reproduce the issue.</p>
+    </details>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Privacy</h2>
+    <p>We respect your privacy. Read our <a href="https://YOUR-DOMAIN/privacy.html">Privacy Policy</a> for details on data and ads.</p>
+  </section>
+
+  <div class="footer">
+    <p class="muted" style="margin:18px 0;">© 2025 Efe Gerek. All rights reserved.</p>
+  </div>
+</main>
+
+</body>
+</html>
